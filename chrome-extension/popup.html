@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YouTube AI Assistant</title>
+    <style>
+        body {
+            width: 350px;
+            padding: 15px;
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        button, input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            box-sizing: border-box;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        #chatSection {
+            margin-top: 20px;
+        }
+
+        #answer {
+            margin-top: 15px;
+            white-space: pre-wrap;
+        }
+
+        #status {
+            margin-top: 10px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>YouTube AI Assistant</h2>
+
+    <p id="videoInfo">Checking current video...</p>
+
+    <button id="processBtn" disabled>
+        Process Video
+    </button>
+
+    <p id="status">Waiting...</p>
+
+    <div id="chatSection">
+        <input
+            type="text"
+            id="question"
+            placeholder="Ask something about the video..."
+            disabled
+        />
+
+        <button id="askBtn" disabled>
+            Ask Question
+        </button>
+
+        <div id="answer"></div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

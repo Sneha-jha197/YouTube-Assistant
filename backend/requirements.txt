@@ -1,0 +1,33 @@
+
+# LangChain ecosystem
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-openai
+
+# LLM and embeddings
+openai
+
+# Vector database
+faiss-cpu
+
+# YouTube transcript extraction
+youtube-transcript-api
+
+# Backend framework
+fastapi
+uvicorn[standard]
+
+# Data validation and settings
+pydantic
+pydantic-settings
+python-dotenv
+
+# Testing
+pytest
+httpx
+
+# Code quality
+ruff
+mypy

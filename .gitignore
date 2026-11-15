@@ -1,0 +1,15 @@
+cat > .gitignore << 'EOF'
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+backend/data/vector_stores/
+.vscode/
+.idea/
+*.log
+EOF
